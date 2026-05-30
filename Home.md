@@ -1,4 +1,4 @@
-Tent -> Train infantry Javelineer and Scout Cavalry, 5 population bonus
+Tent -> Train infantry Javelineer and Scout Cavalry, 5 population bonus<br>
 Command Tent -> Train Advanced Scout Cavalry, healers, and Champions for some civs, heal garrisoned units, 7 population bonus, and resource dropsite
 Scout Cavalry -> 25 resource capacity, 120 vision range, 100 health build palisade wall, tent, command tent, outpost
 Advanced Scout Cavalry -> 120 vision range, more damage, 130 health, faster
