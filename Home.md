@@ -10,6 +10,7 @@ Outposts -> 3 levels: lvl1 80 vision range, lvl2 90 vision range, and lvl3 100 v
 <br>
 Techs -> There are techs also<br>
 <br>
+Heroes -> A brit and rome hero have bonuses
 # Screenshots
 <img width="1000" height="634" alt="image" src="https://github.com/user-attachments/assets/925ac417-1e0b-4244-b926-0e7c848984df" />
 <img width="1000" height="563" alt="image" src="https://github.com/user-attachments/assets/ddcf523f-0157-452a-b0de-90469740d40f" />
