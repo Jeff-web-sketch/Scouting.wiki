@@ -1,2 +1,3 @@
 [Stats](#Stats) <br>
-[Screenshots](#Screenshots)
+[Screenshots](#Screenshots) <br>
+[Images](#OtherImages)
