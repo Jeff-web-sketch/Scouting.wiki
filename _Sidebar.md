@@ -1,2 +1,2 @@
-[Stats](#Stats)
+[Stats](#Stats) <br>
 [Screenshots](#Screenshots)
