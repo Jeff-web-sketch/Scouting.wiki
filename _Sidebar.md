@@ -1,1 +1,2 @@
-[Screenshots](#Screenshots)   
+[Stats](#Stats)
+[Screenshots](#Screenshots)
