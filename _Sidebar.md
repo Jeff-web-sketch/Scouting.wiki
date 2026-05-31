@@ -1,1 +1,1 @@
-[Go to Introduction](#Screenshots)   
+[Screenshots](#Screenshots)   
