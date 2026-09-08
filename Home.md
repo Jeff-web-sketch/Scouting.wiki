@@ -1,4 +1,5 @@
 # Stats
+# Not up to date. Some stats may have changed
 Tent -> Train infantry Javelineer and Scout Cavalry, 5 population bonus<br>
 <br>
 Command Tent -> Train Advanced Scout Cavalry, healers, and Champions for some civs, heal garrisoned units, 7 population bonus, and resource dropsite<br>
