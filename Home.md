@@ -14,6 +14,10 @@ Adv scout build rate to 1.2, and health to 100<br>
 <br>
 <br>
 Every civ has a scout tent and command tent. You can train infantry javilneers and scout cavalry from the scout tent, and at least one type of champion, healers, and advanced scout cavalry<br>
+<br>
+<br>
+There are 3 levels of scout towers, each level increasing the vision range. The 3rd level shoots arrows
+<br>
 # Screenshots
 <img width="1000" height="634" alt="image" src="https://github.com/user-attachments/assets/925ac417-1e0b-4244-b926-0e7c848984df" />
 <img width="1000" height="563" alt="image" src="https://github.com/user-attachments/assets/ddcf523f-0157-452a-b0de-90469740d40f" /> <br>
