@@ -1,4 +1,4 @@
 [Stats](#Stats) <br>
 [Screenshots](#Screenshots) <br>
 [Images](#Images)<br>
-[Version2.0](#Version 2.0 -> 10/21/26)
+<a href="https://github.com/Jeff-web-sketch/Scouting/wiki/Changelog">Version 2.0</a>
