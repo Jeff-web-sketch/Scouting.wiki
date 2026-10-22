@@ -6,4 +6,4 @@
 <a href="https://github.com/Jeff-web-sketch/Scouting/wiki#Screenshots">Screenshots</a><br>
 <a href="https://github.com/Jeff-web-sketch/Scouting/wiki#Images">Images</a><br>
 # Changelog
-<a href="https://github.com/Jeff-web-sketch/Scouting#Readme">Version 2.0</a>
+<a href="https://github.com/Jeff-web-sketch/Scouting">Version 2.0</a>
