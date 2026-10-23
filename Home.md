@@ -1,3 +1,5 @@
+# Overview
+This is a mod for 0 A.D. 28 that adds scouting features and reworks scout towers
 # Stats
 There are four tiers for the different scout cavalry: <br>
 S tier: pers, maur, cart Scout build rate to 1.6, and health to 120<br>
